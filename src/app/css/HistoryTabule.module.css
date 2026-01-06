@@ -1,0 +1,101 @@
+/* 履歴テーブル全体のコンテナ */
+.tableWrapper {
+  width: 100%;
+  margin-top: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden; /* 角丸をテーブルの中身にも適用 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* テーブル本体 */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+/* ヘッダー部分 */
+.table th {
+  background-color: #f9fafb;
+  padding: 14px 16px;
+  color: #4b5563;
+  font-weight: 600;
+  border-bottom: 2px solid #f3f4f6;
+  white-space: nowrap;
+}
+
+/* 各行のスタイル */
+.table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #1f2937;
+  vertical-align: middle;
+}
+
+/* 行にマウスを乗せた時のホバー効果 */
+.table tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* 費目バッジの基本スタイル */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* 費目別の色分け */
+.badgeFixed { 
+  background-color: #dbeafe; 
+  color: #1e40af; 
+} /* 固定費：青 */
+
+.badgeEdu { 
+  background-color: #dcfce7; 
+  color: #166534; 
+} /* 教育費：緑 */
+
+.badgeVariable { 
+  background-color: #fef3c7; 
+  color: #92400e; 
+} /* 変動費：黄 */
+
+/* 金額のセル（数字を見やすく） */
+.amountCell {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 700;
+  text-align: right;
+  color: #111827;
+}
+
+/* 削除ボタン */
+.deleteButton {
+  background: none;
+  border: none;
+  color: #d1d5db;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.deleteButton:hover {
+  color: #ef4444; /* ホバーで赤く */
+  background-color: #fee2e2;
+}
+
+/* ユーティリティ */
+.textRight { text-align: right; }
+.textCenter { text-align: center; }
+.dateCell { color: #6b7280; font-size: 0.85rem; }
